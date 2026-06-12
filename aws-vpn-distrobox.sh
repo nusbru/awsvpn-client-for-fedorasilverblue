@@ -423,7 +423,7 @@ do_start() {
             if ip link show tun0 &>/dev/null 2>&1 && [[ -f "${SCRIPT_DIR}/.vpn-dns-servers" ]]; then
                 sleep 1
                 apply_host_dns
-                log "=== DNS configurado. Browser e pgAdmin devem funcionar agora. ==="
+                log "=== DNS configurado.f==="
                 break
             fi
             sleep 1
